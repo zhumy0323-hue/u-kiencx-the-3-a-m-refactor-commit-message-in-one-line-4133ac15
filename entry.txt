@@ -1,0 +1,1 @@
+Refactored the auth module at 3 a.m. into something beautiful, and if login feels different tomorrow, that is the beauty working.
